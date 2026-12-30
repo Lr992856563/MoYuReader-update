@@ -1,1 +1,1 @@
-{"version":"1.27","url":"https://raw.githubusercontent.com/Lr992856563/MoYuReader-update/main/MoYuReader.exe","mirror":"https://cdn.jsdelivr.net/gh/Lr992856563/MoYuReader-update@main/MoYuReader.zip","note":"v1.27：设置窗口与所有弹窗改用 AntdUI 组件库（仍是单文件 exe，浅/深色跟随阅读背景自动切换，配置键和功能不变）"}
+{"version":"1.28","url":"https://raw.githubusercontent.com/Lr992856563/MoYuReader-update/main/MoYuReader.exe","mirror":"https://cdn.jsdelivr.net/gh/Lr992856563/MoYuReader-update@main/MoYuReader.zip","note":"v1.28：右键/托盘菜单改用 AntdUI 原生圆角菜单，文字渲染与字号统一更清晰，设置窗口和弹窗留白布局收紧"}
