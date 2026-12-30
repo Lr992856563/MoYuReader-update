@@ -1,1 +1,1 @@
-{"version":"1.28","url":"https://raw.githubusercontent.com/Lr992856563/MoYuReader-update/main/MoYuReader.exe","mirror":"https://cdn.jsdelivr.net/gh/Lr992856563/MoYuReader-update@main/MoYuReader.zip","note":"v1.28：右键/托盘菜单改用 AntdUI 原生圆角菜单，文字渲染与字号统一更清晰，设置窗口和弹窗留白布局收紧"}
+{"version":"1.29","url":"https://raw.githubusercontent.com/Lr992856563/MoYuReader-update/main/MoYuReader.exe","mirror":"https://cdn.jsdelivr.net/gh/Lr992856563/MoYuReader-update@main/MoYuReader.zip","note":"右键/托盘菜单改回自绘 GDI 渲染，修复文字无 ClearType 的灰度锯齿发糊；右键菜单、阅读统计、样式与伪装设置三处字体统一为微软雅黑 UI 10.5pt，菜单留白收紧。"}
